@@ -57,21 +57,20 @@ public class FloorCeilBinarySearchImpl implements FloorCeil {
 
 	@Override
 	public Integer floor(Integer[] array, Integer x) {
-		return floor(array, 0, array.length - 1, x);
+		Integer resp = null;
+		if(array != null && array.length > 0){
+			resp = floor(array, 0, array.length - 1, x);
+		}
+		return resp;
 	}
 
 	@Override
 	public Integer ceil(Integer[] array, Integer x) {
-		return ceil(array, 0, array.length - 1, x);
+		Integer resp = null;
+		if(array != null && array.length > 0){
+			resp = ceil(array, 0, array.length - 1, x);
+		}
+		return resp;
 	}
 }
 
-
-/*class Main {
-	public static void main(String[] args) {
-		Integer[] array = {2,4,6,8,10};
-		FloorCeilBinarySearchImpl f = new FloorCeilBinarySearchImpl();
-		System.out.println(f.ceil(array, 6));
-	}
-}
-*/
